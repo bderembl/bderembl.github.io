@@ -1,15 +1,14 @@
-# Created 2025-01-16 Thu 16:14
+# Created 2025-10-15 Wed 10:24
 #+options: toc:nil num:nil tags:nil todo:nil ^:{} title:nil broken-links:mark
 #+options: html-style:nil
 #+author: Bruno Deremble
 #+html_head: <base target="_blank">
 #+keywords: geophysical fluid dyamics
-
 * News
 
+- Sep. 2025: Lennard Miller's PhD defense: Gyre Turbulence and Gulf Stream dynamics. Well done Lennard.
 - Nov. 2024: Alexandre Legay's PhD defense. Congratulations Alexandre!
 - Nov. 2023: PhD position available to study oceanic convection on the Coriolis Platform (biggest rotating tank in the world). [[https://bderembl.github.io/pub/tmp/phd_coriolis.pdf][See Document]]
-
 * Research
 I am a physical oceanographer (CNRS researcher at University Grenoble Alpes -
 IGE). The aim of my
@@ -27,7 +26,6 @@ projects include:
 - Identifying and characterizing the ocean low-frequency variability
   in idealized and realistic ocean models,
 - Understanding the eddy-topography interaction.
-
 * Teaching
 I am an adjunct professor at Ecole Polytechnique, working in the
 Department of Mechanics. My role involves teaching lab experiments to small
@@ -47,7 +45,6 @@ machine learning in the context of climate and energy.
 I also taught "Physical Oceanography" at Ecole Normale Supérieure, "Dynamics of
 Atmosphere and Oceans" and "Boundary layer Meteorology" "at Ecole Polytechnique
 (see lecture notes below).
-
 ** Physical oceanography M1 ENS Geosciences
 
 - [[file:data/week1.pdf][Introduction]]
@@ -59,7 +56,6 @@ Atmosphere and Oceans" and "Boundary layer Meteorology" "at Ecole Polytechnique
 - [[file:data/week7.pdf][Le courant antarctique circumpolaire]]
 - [[file:data/tp1.pdf][TP1: Modèles de Stommel et Munk]]
 - [[file:data/tp2.pdf][TP2: Atlas des tourbillons océaniques]]
-
 ** Laboratory experiments MEC473 Polytechnique
 
 - [[file:data/mec473_gfd.pdf][Elements of geophysical fluid dynamics]]
@@ -74,17 +70,10 @@ article on the dynamics of lava flows. This project provided an opportunity for
 students to apply theoretical concepts and engage in scientific writing through
 hands-on research.
 
-- [[file:pub/villard.peyrin.ea_2024.pdf][Le courant de gravite en regime visqueux, by T. Villard, F. Peyrin, B. Deremble (2024)]]
-
-
-
-
+- [[file:pub/villard.peyrin.ea_2024.pdf][Le courant de gravite en regime visqueux, by T. Villard, F. Peyrin, B. Deremble (2024)]] [[https://bupdoc.udppc.asso.fr/consultation/une_fiche_simple.php?ID_fiche=24224][(Bulletin de l'Union des Physiciens, no 1068, pp 881-894)]]
 ** Dynamique de l'atmosphère et des océans MEC433 Polytechnique
 
 - [[file:data/PC5_ipythonnb.zip][PC5_ipythonnb.zip]]
-
 * Publications
 #+bibliography: biblio_web plain option:-d option:-r option:-nokeywords option:-nobibsource option:-nokeys option:-dl
-
-
 * Footer
