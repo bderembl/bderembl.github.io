@@ -1,4 +1,4 @@
-# Created 2026-06-10 Wed 16:56
+# Created 2026-12-01 Tue 16:34
 #+options: toc:nil num:nil tags:nil todo:nil ^:{} title:nil broken-links:mark
 #+options: html-style:nil
 #+author: Bruno Deremble
@@ -6,6 +6,7 @@
 #+keywords: geophysical fluid dyamics
 * News
 
+- Sep. 2026: Max Coppin's PhD defense: Ekman layer dynamics.
 - Sep. 2025: Lennard Miller's PhD defense: Gyre Turbulence and Gulf Stream dynamics. Well done Lennard.
 - Nov. 2024: Alexandre Legay's PhD defense. Congratulations Alexandre!
 - Nov. 2023: PhD position available to study oceanic convection on the Coriolis Platform (biggest rotating tank in the world). [[https://bderembl.github.io/pub/tmp/phd_coriolis.pdf][See Document]]
